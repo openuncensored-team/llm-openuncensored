@@ -1,8 +1,7 @@
 # llm-openuncensored
 
-[![PyPI](https://img.shields.io/pypi/v/llm-openuncensored.svg)](https://pypi.org/project/llm-openuncensored/)
-[![Tests](https://github.com/OpenUncensored/llm-openuncensored/actions/workflows/test.yml/badge.svg)](https://github.com/OpenUncensored/llm-openuncensored/actions/workflows/test.yml)
-[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/OpenUncensored/llm-openuncensored/blob/main/LICENSE)
+[![Tests](https://github.com/openuncensored-team/llm-openuncensored/actions/workflows/test.yml/badge.svg)](https://github.com/openuncensored-team/llm-openuncensored/actions/workflows/test.yml)
+[![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](https://github.com/openuncensored-team/llm-openuncensored/blob/main/LICENSE)
 
 [LLM](https://llm.datasette.io/) plugin for uncensored and abliterated models hosted by [OpenUncensored](https://openuncensored.com/).
 
